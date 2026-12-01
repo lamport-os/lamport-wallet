@@ -1,6 +1,8 @@
+<img src="docs/social-preview.png" alt="LAMPORT WALLET" width="100%">
+
 # Lamport Wallet
 
-A terminal Solana wallet for LAMPORT OS, built on the official [Solana CLI](https://github.com/anza-xyz/agave).
+A terminal Solana wallet for [LAMPORT OS](https://github.com/LamportOS/lamport-os), built on the official [Solana CLI](https://github.com/anza-xyz/agave). See also [Lamport Browser](https://github.com/LamportOS/lamport-browser).
 
 ## Features
 
@@ -38,9 +40,11 @@ Or open **Lamport Wallet** from the app menu.
 ## Files
 
 | File | Purpose |
-|---|---|
+| --- | --- |
 | `bin/lamport-wallet` | The wallet menu (bash) |
 | `bin/token` | Prints the LAMPORT token contract address |
 | `share/lamport-wallet.desktop` | App menu entry |
-| `share/wallet.svg` | App icon |
+| `share/wallet.svg` | Desktop app icon |
 | `install.sh` | Installer |
+| `docs/social-preview.png` | README and social image |
+| `docs/icon.png` | LAMPORT mark |
