@@ -2,6 +2,9 @@
 
 A terminal Solana wallet for LAMPORT OS, built on the official [Solana CLI](https://github.com/anza-xyz/agave).
 
+<img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/645f691e-5bf0-405e-9da6-bc9452c6068e" />
+
+
 ## Features
 
 - Create a new wallet or import one from a seed phrase (same derivation path as Phantom, `m/44'/501'/0'/0'`)
